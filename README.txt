@@ -64,5 +64,6 @@ Feedback and bug reports: tell me the file type and, if you can, send the
 file that shows a wrong or blank thumbnail.
 
 Created by Yves Allaire (2026)
+Built with help from Claude (Anthropic)
 MIT licensed
 
