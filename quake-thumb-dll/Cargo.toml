@@ -1,0 +1,27 @@
+[package]
+name = "quake-thumb-dll"
+version = "0.1.0"
+edition = "2021"
+description = "Windows Explorer thumbnail provider for Quake WAL, PCX and LMP files"
+license = "MIT"
+
+[lib]
+name = "quake_thumb"
+crate-type = ["cdylib"]
+
+[dependencies]
+quake-formats = { path = "../quake-formats" }
+# Needed directly: the #[implement] macro expands to paths under `windows_core`.
+windows-core = "0.58"
+windows = { version = "0.58", features = [
+    "implement",
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_System_Com",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Registry",
+    "Win32_System_SystemServices",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_PropertiesSystem",
+] }

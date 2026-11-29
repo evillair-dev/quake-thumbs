@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["quake-formats", "quake-palette", "quake-thumb-dll"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

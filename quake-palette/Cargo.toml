@@ -1,0 +1,9 @@
+[package]
+name = "quake-palette"
+version = "0.1.0"
+edition = "2021"
+description = "Extracts the Quake 2 palette from pak0.pak or colormap.pcx for the Quake thumbnail provider"
+license = "MIT"
+
+[dependencies]
+quake-formats = { path = "../quake-formats" }

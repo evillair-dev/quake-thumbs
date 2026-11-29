@@ -1,0 +1,6 @@
+target/
+installer/Output/
+installer/*.dll
+installer/*.exe
+*.pcx
+*.pak

@@ -1,0 +1,8 @@
+[package]
+name = "quake-formats"
+version = "0.1.0"
+edition = "2021"
+description = "Safe, dependency-free decoders for Quake WAL, PCX and LMP images"
+license = "MIT"
+
+[dependencies]
